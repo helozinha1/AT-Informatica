@@ -2,6 +2,7 @@ const express = require('express');
 const app = express();
 const infoRoutes = require('./routes/infoRoutes');
 
+app.use(express.static('public'));
 app.use(express.json());
 
 app.use('/produtos', infoRoutes);
